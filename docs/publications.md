@@ -2,6 +2,10 @@
 
 [Moilanen, A., Lehtinen, P., Kohonen, I., Virtanen, E., Jalkanen, J. and Kujala, H. 2022. Novel methods for spatial prioritization with applications in conservation, land use planning and ecological impact avoidance. Methods in Ecology and Evolution](https://doi.org/10.1111/2041-210X.13819)
 
+**The new prioritization algorithm used in Zonation 5 since v3.0**
+
+[Lehtinen, P., and A. Moilanen. 2026. “ Fast and Exact Algorithm for Balanced Spatial Priority Ranking.” Diversity and Distributions 32, no. 9: e70261](https://doi.org/10.1111/ddi.70261)
+
 **The concepts and structure of spatial prioritization, and the role of data quality**
 
 *Effects of data amount*

@@ -14,7 +14,7 @@ Zonation 5 is arguably the most powerful approach to spatial priority ranking cu
 [![Screenshot](screenshot2.png)](screenshot2.png)
 *Zonation 5 curves tab showing performance curves*
 
-## Download Zonation 5 v2.4
+## Download Zonation 5 v3.0
 
 [Release notes](https://github.com/zonationteam/Zonation5/releases/latest)
 
@@ -24,7 +24,7 @@ Zonation 5 is arguably the most powerful approach to spatial priority ranking cu
 
 [Apptainer definition file](https://github.com/zonationteam/Zonation5/releases/latest/download/Zonation5.def)
 
-[Manual and example setups](https://github.com/zonationteam/Zonation5/releases/download/v2.0/manual_and_example_setups.zip)
+[Manual and example setups](https://github.com/zonationteam/Zonation5/releases/download/v3.0/manual_and_example_setups.zip)
 
 See the manual for installation instructions.
 
